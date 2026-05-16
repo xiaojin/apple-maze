@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git -C /Users/jin/Documents/AI/HotelPriceMatch config --local --list)",
+      "Bash(git -C /Users/jin/Documents/Claude/Projects/Game config --local --list)",
+      "Bash(git config *)",
+      "Bash(git remote *)",
+      "Bash(git add *)",
+      "Bash(git commit *)",
+      "Bash(git push *)"
+    ]
+  }
+}
